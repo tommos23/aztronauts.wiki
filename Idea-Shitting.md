@@ -13,6 +13,8 @@ Returning from expedition, player finds home ship conquered by conquista-bots
 
 3 temple levels and a boss fight against Cortomaton
 
+Navigation between levels as a mini-game
+
 ## Mahonics
 
 Jump/double jump
