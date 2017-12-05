@@ -11,7 +11,7 @@ Freeing little fellas as collectibles
 
 Returning from expedition, player finds home ship conquered by conquista-bots
 
-3 temple levels and a boss fight against Cort-35
+3 temple levels and a boss fight against Cortomaton
 
 ## Mahonics
 
